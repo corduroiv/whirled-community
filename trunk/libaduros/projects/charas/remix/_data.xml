@@ -1,0 +1,4 @@
+<datapack>
+	<file name="Sprites" type="Image" value="sprites.gif" info="The sprite sheet. Generate your own at http://charas-project.net. This should be in GIF format or (non-indexed) PNG" />
+	<file name="_CONTENT" value="Charas.swf" />
+</datapack>

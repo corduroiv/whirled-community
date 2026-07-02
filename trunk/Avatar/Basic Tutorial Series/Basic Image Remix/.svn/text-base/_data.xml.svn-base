@@ -1,0 +1,6 @@
+<datapack>
+<file name="_CONTENT" type="Blob" value="Basic Image Remix Tutorial.swf"/>
+
+<file name="RemixImage" type="DisplayObject" value="face.png" info="Remixable Image."/>
+
+</datapack>

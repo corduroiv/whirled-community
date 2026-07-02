@@ -1,0 +1,43 @@
+<project default="build-swc" basedir=".">
+
+  <property name="app.name" value="libaduros"/>
+  <property name="app.source-dir" value="src"/>
+  <property name="app.library-dir" value="lib"/>
+  <property name="app.external-library-dir" value="extlib"/> <!-- Non standard -->
+
+  <property name="app.package-dir" value="test"/>
+  <property name="app.enable-server-agent" value="true"/>
+  <property name="app.server-agent-package-dir" value="test"/>
+  <property name="app.server-agent" value="Server"/>
+<!--  <property name="app.enable-server-agent" value="true"/>-->
+
+  <!-- Point $WHIRLED_HOME to your SDK. -->
+  <property environment="env" />
+  <property name="sdk.dir" value="${env.WHIRLED_HOME}" />
+  <import file="${sdk.dir}/etc/project-include.xml"/>
+
+  <target name="build-swc" depends="prepare-flex">
+    <java jar="${flex.path}/lib/compc.jar" fork="true" failonerror="true">
+      <arg value="-load-config=${etc.dir}/whirled-config.xml"/>
+      <arg value="-library-path+=${build.root}/dist/lib/flexlib.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/tweener.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/ooolib.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/naryalib.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/nenyalib.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/vilyalib.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/whirledlib.swc"/>
+      <arg value="-library-path+=${build.root}/dist/lib/whirledthanelib.swc"/>
+      <arg value="-external-library-path+=${app.external-library-dir}"/>
+      <arg value="-library-path+=${app.library-dir}"/>
+      <arg value="-compiler.source-path=${app.source-dir}"/>
+      <arg value="-compiler.source-path=${build.root}/contrib/src/as"/>
+      <arg value="${app.source-extras.arg}"/>
+      <arg value="${app.lib-extras.arg}"/>
+      <arg value="-include-sources"/>
+      <arg value="${app.source-dir}/aduros"/>
+      <arg value="-output"/>
+      <arg value="${app.name}.swc"/>
+    </java>
+  </target>
+
+</project>

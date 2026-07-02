@@ -1,0 +1,7 @@
+<datapack>
+<file name="_CONTENT" type="Blob" value="Basic Color Matrix Remix Tutorial.swf"/>
+
+<data name="RemixColor" type="Color" value="000000" info="The remix color."/>
+
+
+</datapack>

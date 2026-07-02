@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/70/trunk/libaduros/src/aduros/game
+END
+Trophy.as
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/26/trunk/libaduros/src/aduros/game/Trophy.as
+END
+Metrics.as
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/65/trunk/libaduros/src/aduros/game/Metrics.as
+END
+StatTracker.as
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/70/trunk/libaduros/src/aduros/game/StatTracker.as
+END
+LoadBalancer.as
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/37/trunk/libaduros/src/aduros/game/LoadBalancer.as
+END
+Job.as
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/62/trunk/libaduros/src/aduros/game/Job.as
+END
+Stat.as
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/26/trunk/libaduros/src/aduros/game/Stat.as
+END
+Scheduler.as
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/66/trunk/libaduros/src/aduros/game/Scheduler.as
+END

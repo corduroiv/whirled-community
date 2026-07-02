@@ -1,0 +1,19 @@
+<datapack>
+<file name="_CONTENT" type="Blob" value="remixable kirby.swf"/>
+
+<data name="BodyColor" type="Color" value="FF71FF" info="Kirby's Body Color."/>
+<data name="ShineColor" type="Color" value="FFFFFF" info="Kirby's Shiny Part Color."/>
+<data name="FootColor" type="Color" value="FF0000" info="Kirby's Foot Color."/>
+<data name="EyeColor" type="Color" value="2F5EB0" info="Kirby's Eye Color."/>
+
+<data name="BodyColor2" type="Color" value="F86088" info="Kirby's Custom State Body Color."/>
+<data name="ShineColor2" type="Color" value="FFFFFF" info="Kirby's Custom State Shiny Part Color."/>
+<data name="FootColor2" type="Color" value="FF0000" info="Kirby's Custom State Foot Color."/>
+<data name="EyeColor2" type="Color" value="FF0000" info="Kirby's Custom State Eye Color."/>
+
+<file name="RemixImage" type="Blob" value="remixPart.swf" info="Custom Hat for Kirby."/>
+<file name="RemixSkin" type="Blob" value="remixSkin.swf" info="Graphic Skin Overlay for Kirby."/>
+<file name="RemixTail" type="Blob" value="remixTail.swf" info="Custom Background for Kirby."/>
+<file name="RemixWep" type="DisplayObject" height="100" width="275" value="remixWeapon.swf" info="Custom Weapon image for Kirby."/>
+
+</datapack>

@@ -1,0 +1,11 @@
+<!-- build configuration -->
+<project name="Charas" default="compile" basedir=".">
+
+  <!-- defines our project name and type -->
+  <property name="app.name" value="Charas"/>
+  <property name="app.type" value="avatar"/>
+  <property name="app.data-dir" value="remix"/>
+
+  <import file="../aduros-project.xml"/>
+
+</project>

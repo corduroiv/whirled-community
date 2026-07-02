@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/57/trunk/libaduros/src/aduros/net
+END
+RemoteProvider.as
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/17/trunk/libaduros/src/aduros/net/RemoteProvider.as
+END
+REMOTE.as
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/15/trunk/libaduros/src/aduros/net/REMOTE.as
+END
+RemoteProxy.as
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/57/trunk/libaduros/src/aduros/net/RemoteProxy.as
+END
+RemoteCaller.as
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/17/trunk/libaduros/src/aduros/net/RemoteCaller.as
+END
+BatchInvoker.as
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/33/trunk/libaduros/src/aduros/net/BatchInvoker.as
+END

@@ -1,0 +1,20 @@
+#summary This is the Wiki for the Whirled Community SVN.
+
+= Introduction =
+
+Feel free to upload/download the files here to help with your own Whirled projects!
+
+
+= Details =
+
+==Redistribution==
+
+The content found here is for learning and example purposes ONLY! None of the art or code is to be redistributed without written consent from the original creator unless otherwise noted. All cases found not abiding by these rules will be prosecuted in the fullest extent.
+
+==Protection==
+
+As is the nature of the internet, I cannot promise any protection on any works contributed to the SVN. All contributors are suggested to add a Copyright statement or some form of proof that you are the original creator if you wish to retain the rites to your works. This is mainly here to help other coders, but the good people suffer for the few out there who seek to take advantage.
+
+==How to Use==
+
+Download/install the newest version of TortoiseSVN(http://tortoisesvn.net/). Create a new folder. Right click and choose check out. Add the url. The end. Will be revising this later.

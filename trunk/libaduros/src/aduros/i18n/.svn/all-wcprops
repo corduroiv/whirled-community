@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/28/trunk/libaduros/src/aduros/i18n
+END
+MessageBundle.as
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/28/trunk/libaduros/src/aduros/i18n/MessageBundle.as
+END
+MessageUtil.as
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/13/trunk/libaduros/src/aduros/i18n/MessageUtil.as
+END

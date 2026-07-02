@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 38
+/svn/!svn/ver/41/trunk/AVRG/simpleavrg
+END
+build.bat
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/build.bat
+END
+ScoreBoard.as
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/41/trunk/AVRG/simpleavrg/ScoreBoard.as
+END
+ScoreBoardEvent.as
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/ScoreBoardEvent.as
+END
+MonsterMob.as
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/41/trunk/AVRG/simpleavrg/MonsterMob.as
+END
+Server.as
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/41/trunk/AVRG/simpleavrg/Server.as
+END
+SimpleAVRGConstants.as
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/SimpleAVRGConstants.as
+END
+SimpleAVRG.as
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/41/trunk/AVRG/simpleavrg/SimpleAVRG.as
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/README
+END
+build.xml
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/29/trunk/AVRG/simpleavrg/build.xml
+END
+MonsterSprite.as
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/MonsterSprite.as
+END
+NOTICE
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/NOTICE
+END
+LICENSE
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/30/trunk/AVRG/simpleavrg/LICENSE
+END
